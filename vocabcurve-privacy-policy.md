@@ -1,6 +1,6 @@
 # Privacy Policy for VocabCurve
 
-**Last Updated**: November 27, 2026
+**Last Updated**: December 1, 2026
 
 This is a copy of the policy at https://wihoho.github.io/privacy/vocabcurve/.
 
@@ -12,6 +12,7 @@ This policy covers the **VocabCurve** Android app (package com.wihoho.vocabcurve
 - Explanations you asked for, kept so you don't need to ask again.
 - Your settings, such as "My language" and the reminder time.
 - Photos you choose to read words from are processed on the phone (text recognition runs on the device) and are not kept or sent anywhere.
+- The optional **floating Explain button** (off until you turn it on in Settings) takes one picture of your screen only when you tap it, with Android's screen-sharing permission, so you can pick a word in apps where text can't be selected. That picture is read on the phone (text recognition runs on the device), kept only in memory while you pick a word, and never saved or sent anywhere. Only the word you pick and its line of text are sent, and only if you ask for an explanation.
 
 All of this is stored on the phone, in the app's private storage. Dictionaries work offline; looking up a word never sends it anywhere.
 
@@ -47,7 +48,7 @@ Dictionary meanings (and, if you ask, your saved sentences) are translated into 
 
 ## Permissions
 
-Internet (for the optional sync, Google sign-in, AI explanations, dictionary downloads and the one-time translation model download) and notifications (for the optional daily review reminder). Photos are taken or picked through the phone's own camera and photo picker, so the app needs no camera or storage permission. No location, contacts or microphone permissions.
+Internet (for the optional sync, Google sign-in, AI explanations, dictionary downloads and the one-time translation model download) and notifications (for the optional daily review reminder). Photos are taken or picked through the phone's own camera and photo picker, so the app needs no camera or storage permission. The optional floating Explain button needs "Display over other apps" (to show the button) and a screen-sharing foreground service with an ongoing notification (to take the one picture when you tap it); nothing is captured until you tap the button. No location, contacts or microphone permissions.
 
 ## Storage and deletion
 
