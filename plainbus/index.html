@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlainBus – Privacy Policy</title><style>
+:root{color-scheme:light dark;--fg:#181a1b;--muted:#6e6a63;--bg:#f6f4ee;--line:#d8d3c5;--accent:#e06d3b}
+@media(prefers-color-scheme:dark){:root{--fg:#f5f2eb;--muted:#a9a398;--bg:#161513;--line:#3b3833;--accent:#f08050}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 16px 64px} h1{font-size:28px;line-height:1.2;margin:0 0 6px} h2{font-size:18px;margin:28px 0 8px}
+.muted{color:var(--muted)} a{color:var(--accent)} li{margin:4px 0} header{display:flex;gap:12px;align-items:center;margin-bottom:18px}
+header img{width:44px;height:44px;border-radius:10px}
+</style></head><body><main><header><img src="icon.png" alt=""><div><h1>PlainBus privacy policy</h1><div class="muted">Last updated December 6, 2026</div></div></header>
+<p>This policy covers the <b>SG Bus Timing: PlainBus</b> Android app (“PlainBus”), an independent Singapore bus timing and commute app. PlainBus has no account, no ads, no analytics and no advertising trackers. It uses the internet to fetch live bus arrivals, MRT service alerts, and stop database updates via our PlainAPI proxy server.</p>
+<h2>What is sent to our server</h2>
+<ul>
+<li><b>Bus stop queries:</b> When you view or refresh live bus timings, PlainBus sends the 5-digit Singapore bus stop code to our PlainAPI proxy server, which queries the Land Transport Authority (LTA) DataMall feed and returns enriched arrival timings.</li>
+<li><b>MRT service alerts &amp; route snapshots:</b> Requests to fetch active train service alerts and updated public bus stop/route reference files.</li>
+</ul>
+<p>Our PlainAPI server keeps every request and response in full for <b>14 days</b> to troubleshoot transit feed issues and improve arrival accuracy, then deletes them automatically. You may request deletion earlier by emailing the contact address below.</p>
+<h2>What stays strictly on your phone</h2>
+<ul>
+<li><b>Optional location (GPS):</b> If you grant location permission in the Nearby tab, your coordinates are used strictly on your phone to calculate distances to nearby bus stops. Your GPS coordinates are never uploaded to PlainAPI or any third party. All core features work without location permission.</li>
+<li><b>EZ-Link &amp; NETS FlashPay NFC reader:</b> Reading stored-value CEPAS cards happens strictly locally on your device using Android NFC (IsoDep). Card numbers, balances, and recent trips never leave your phone.</li>
+<li><b>Commute routines &amp; backups:</b> Pinned stops, routines, and settings are stored privately on your phone. Exported <code>.zip</code> backup files and shared timing summaries only leave your device when you explicitly choose to share or save them.</li>
+</ul>
+<h2>What we don't do</h2>
+<ul>
+<li>We don't sell or transfer your data to third parties or advertisers.</li>
+<li>We don't show ads or use advertising IDs.</li>
+<li>We don't require sign-in or accounts.</li>
+<li>We don't upload your GPS location or NFC card details.</li>
+</ul>
+<h2>Transit data attribution</h2>
+<p>Bus arrival and route data is sourced from the Land Transport Authority (LTA) DataMall (<a href="https://datamall.lta.gov.sg">datamall.lta.gov.sg</a>). PlainBus is an independent app and is not affiliated with or endorsed by LTA, SMRT, SBS Transit, Tower Transit, or Go-Ahead.</p>
+<h2>Children</h2>
+<p>The app is a general transit utility and is not directed at children under 13.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the updated version will be posted on this page with a new date.</p>
+<h2>Contact</h2>
+<p>Questions or data deletion requests: email <a href="mailto:tmosby137@gmail.com">tmosby137@gmail.com</a>, or <a href="https://github.com/wihoho/privacy/issues">open an issue on GitHub</a> (issues are public, so please use email for anything personal).</p>
+</main></body></html>
