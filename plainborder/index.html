@@ -6,18 +6,17 @@ body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-appl
 main{max-width:720px;margin:0 auto;padding:40px 16px 64px} h1{font-size:28px;line-height:1.2;margin:0 0 6px} h2{font-size:18px;margin:28px 0 8px}
 .muted{color:var(--muted)} a{color:var(--accent)} li{margin:4px 0} header{display:flex;gap:12px;align-items:center;margin-bottom:18px}
 header img{width:44px;height:44px;border-radius:10px}
-</style></head><body><main><header><img src="icon.png" alt=""><div><h1>PlainBorder privacy policy</h1><div class="muted">Last updated December 6, 2026</div></div></header>
-<p>This policy covers the <b>Checkpoint Camera: PlainBorder</b> Android app (“PlainBorder”), an independent Singapore–Johor Bahru border crossing camera and advisor app. PlainBorder has no accounts, no ads, no advertising IDs, and requests zero location, camera, or storage permissions. It uses the internet only to fetch cached Singapore-side traffic feeds via PlainAPI and async trip advice via PlainAI.</p>
-<h2>What is sent to our servers</h2>
+</style></head><body><main><header><img src="icon.png" alt=""><div><h1>PlainBorder privacy policy</h1><div class="muted">Last updated December 7, 2026</div></div></header>
+<p>This policy covers the <b>JB Traffic: PlainBorder</b> Android app (“PlainBorder”), an independent app that shows Singapore–Johor Bahru checkpoint road delay, live checkpoint cameras and daily jam curves. PlainBorder has no accounts, no ads, no advertising IDs, no AI features, and requests no location, camera, or storage permissions. It uses the internet only to fetch Singapore-side traffic data through our PlainAPI server.</p>
+<h2>What is sent to our server</h2>
 <ul>
-<li><b>Checkpoint feed queries (PlainAPI):</b> Selected crossing direction (<code>sg_to_jb</code> or <code>jb_to_sg</code>) and requested Singapore-side LTA camera frame IDs are sent to our PlainAPI proxy server to return cached camera frames, expressway travel times, traffic incidents, 24-hour congestion curves, and cross-border bus arrivals (950, 170, 160).</li>
-<li><b>PlainAI Trip Advisor requests:</b> When you tap <i>Ask PlainAI Advisor</i>, your chosen origin area, JB destination, travel mode (car, bike, or bus), target window, and current cached checkpoint wait estimates are sent to our PlainAI gateway along with a random per-install identifier (<code>X-Install-Id</code>) used only for daily rate limiting.</li>
+<li><b>Checkpoint data requests (PlainAPI):</b> the chosen direction (<code>sg_to_jb</code> or <code>jb_to_sg</code>), the day whose curve you open, and the camera pictures shown. PlainAPI answers with the current road delay, Singapore-side LTA camera pictures, and recorded 24-hour delay curves. No install ID or personal data is sent.</li>
 </ul>
-<p>Both PlainAPI and PlainAI retain every request and response in full for <b>14 days</b> to diagnose feed issues and improve reliability and results, then delete them automatically. You may request earlier deletion by emailing the contact address below.</p>
-<h2>What stays strictly on your phone</h2>
+<p>PlainAPI retains every request and response in full for <b>14 days</b> to diagnose feed issues and improve reliability, then deletes them automatically. You may request earlier deletion by emailing the contact address below.</p>
+<h2>What stays on your phone</h2>
 <ul>
 <li><b>No GPS or location collection:</b> PlainBorder never accesses your device location.</li>
-<li><b>Preferences, pins, and backups:</b> Pinned cameras, Low-Data mode, watch thresholds, SGD/MYR converter values, and cached snapshots stay locally on your phone. Exported <code>.zip</code> backups and shared crossing status summaries leave your device only when you choose to share them.</li>
+<li><b>Preferences and cache:</b> your chosen direction and checkpoint, the last reading, the last camera pictures and today's curves are stored only on your phone so the app works on a weak signal.</li>
 </ul>
 <h2>What we don't do</h2>
 <ul>
@@ -26,7 +25,7 @@ header img{width:44px;height:44px;border-radius:10px}
 <li>We don't require sign-in or accounts.</li>
 </ul>
 <h2>Transit &amp; camera data attribution</h2>
-<p>Singapore-side traffic camera images, expressway travel times, traffic incidents, and cross-border bus arrival timings are sourced from Land Transport Authority (LTA) DataMall (<a href="https://datamall.lta.gov.sg">datamall.lta.gov.sg</a>). Coverage is limited to Singapore-side LTA cameras and expressways. PlainBorder is an independent app and is not affiliated with or endorsed by LTA, ICA, or Malaysian authorities.</p>
+<p>Singapore-side traffic camera images and road speed bands are sourced from Land Transport Authority (LTA) DataMall (<a href="https://datamall.lta.gov.sg">datamall.lta.gov.sg</a>); PlainBorder records the road speeds every 5 minutes to build its delay curves. Coverage is limited to Singapore-side LTA cameras and roads. PlainBorder is an independent app and is not affiliated with or endorsed by LTA, ICA, or Malaysian authorities.</p>
 <h2>Children</h2>
 <p>PlainBorder is a general travel and local traffic utility and is not directed at children under 13.</p>
 <h2>Changes</h2>
