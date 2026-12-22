@@ -1,6 +1,6 @@
 # Privacy Policy for NanoEvent
 
-**Last Updated**: November 27, 2026
+**Last Updated**: December 22, 2026
 
 ## Overview
 
@@ -11,6 +11,8 @@ NanoEvent ("we", "our", or "the extension") turns text and images you select int
 - **Text you select**: when you highlight text and choose "Extract Event with NanoEvent", that text is used to find the event's title, date, time and location. So that an event can be named and dated correctly when you select only part of it (for example just "Thursday 7:15"), NanoEvent also includes the page's title, its web address host (such as `example.com`, not the full address), its language, and up to about 300 characters of text just before and after your selection.
 - **Images you select or crop**: when you right-click an image or use the crop tool, that image is used the same way, together with the page's title, host and language.
 - **Your time zone, language setting and today's date**, so that times like "3 pm PST" and dates like 12/7 are read correctly.
+
+- **A random install code**: NanoEvent makes a random code when it first runs an extraction, keeps it in your browser's extension storage, and sends it with each extraction to the developer's AI server. The server uses it only to count how many extractions each install has made that day, so that everyone gets a fair daily share. It stores a scrambled (hashed) form of the code, and a hashed form of your network address for the same purpose, next to the daily counts. The code is not made from anything about you or your computer, it is not sent to OpenRouter, and it is removed from your browser when you remove the extension.
 
 NanoEvent does not read pages you don't extract from. Text you paste into the NanoEvent popup is sent on its own, without anything from the open page.
 
@@ -35,7 +37,7 @@ So the developer can tell whether NanoEvent works for people, it sends a small a
 
 ## What we do NOT collect
 
-- No account, name, email address or other personal identification.
+- No account, name, email address or other personal identification. The random install code above is not linked to any of these.
 - No browsing history or tracking. The only usage data are the anonymous counts above.
 - No storage of your events, emails or schedules on any server, apart from the 14-day request log described above.
 - No sale or sharing of data with advertisers or data brokers.
@@ -44,7 +46,7 @@ So the developer can tell whether NanoEvent works for people, it sends a small a
 
 - **activeTab**: reads the text or image you select on the current tab when you run the extension.
 - **contextMenus**: adds "Extract Event with NanoEvent" to the right-click menu.
-- **storage**: saves your preferences (such as the theme) in your browser.
+- **storage**: saves your preferences (such as the theme) and the random install code in your browser.
 - **scripting**: runs the selection and crop helper on the page where you start an extraction.
 - **Host permission** (`https://openrouter.ai/*`): sends the extraction request to the fallback AI endpoint described above.
 
