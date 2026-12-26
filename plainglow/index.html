@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlainGlow – Privacy Policy</title><style>
+:root{color-scheme:light dark;--fg:#1c1e22;--muted:#5d6370;--bg:#fff;--line:#e3e6eb;--accent:#6b3fa0}
+@media(prefers-color-scheme:dark){:root{--fg:#e9ebf0;--muted:#9aa1b2;--bg:#15171c;--line:#2f3440;--accent:#c9a6e8}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 16px 64px} h1{font-size:28px;line-height:1.2;margin:0 0 6px} h2{font-size:18px;margin:28px 0 8px}
+.muted{color:var(--muted)} a{color:var(--accent)} li{margin:4px 0} header{display:flex;gap:12px;align-items:center;margin-bottom:18px}
+header img{width:44px;height:44px;border-radius:10px} .card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:10px 0}
+</style></head><body><main><header><img src="icon.png" alt=""><div><h1>PlainGlow privacy policy</h1><div class="muted">Last updated December 26, 2026</div></div></header>
+<p>This policy covers the <b>PlainGlow</b> Android app (“PlainGlow”, listed as “Aurora Forecast: PlainGlow”), an aurora forecast with northern lights alerts for a place you choose. In short: <b>PlainGlow has no server and sends nothing to us.</b> It has no account, no ads, no analytics and no tracking.</p>
+<h2>Information the app handles</h2><ul><li>Your place: its name and its latitude and longitude.</li><li>Your alert rules (Kp level, aurora chance, solar wind, darkness, cloud, time window, quiet time) and settings such as the colour style.</li><li>Recently downloaded forecasts, kept as a cache so the app opens fast and works briefly offline.</li></ul>
+<p>All of this is stored only on your phone, in the app's private storage. We never receive it.</p>
+<h2>Forecast services the app contacts</h2><p>To show the forecast, your phone talks directly to these public services. Each request carries your phone's IP address and a short app name (“PlainGlow”), as every internet request does; none carries a name, account or device ID.</p>
+<div class="card"><ul>
+<li><b>NOAA Space Weather Prediction Center</b> (services.swpc.noaa.gov): Kp index, solar wind and the OVATION aurora model. These requests contain no location; the app picks your spot out of the global map on the phone.</li>
+<li><b>MET Norway</b> (api.met.no): cloud cover for your place. The request contains your place's coordinates rounded to two decimals (about 1 km). MET Norway logs the IP address of requests for operations and abuse prevention; see <a href="https://api.met.no/doc/TermsOfService">its terms</a>.</li>
+<li><b>US National Weather Service</b> (api.weather.gov): only for places in the United States, and only when MET Norway gives no answer, as a second cloud source. That request contains your place's coordinates rounded to four decimals.</li>
+<li><b>Open-Meteo geocoding</b> (geocoding-api.open-meteo.com): only when you type a place name in the search box; the text you type is sent to find matching places. See <a href="https://open-meteo.com/en/terms">its terms</a>.</li>
+</ul></div>
+<h2>Location</h2><p>The approximate location permission is optional. It is asked only if you tap “Use my location” to fill in your place once. The app never reads your location in the background; after that it uses the saved place. You can also type a place or coordinates instead.</p>
+<h2>Notifications and background checks</h2><p>If you turn alerts on, the app asks for the notification permission and checks the forecast about every 15 minutes in the background, using the same services above. Alerts are worked out on your phone. Turning alerts off stops the checks.</p>
+<h2>Storage and deletion</h2><p>Uninstalling the app removes all its data. Since we never receive your data, there is nothing for us to delete on our side.</p>
+<h2>What we don't do</h2><ul><li>We don't collect personal or sensitive information.</li><li>We don't sell or transfer user data to third parties.</li><li>We don't show ads or use advertising IDs.</li><li>We don't use analytics or crash-reporting services.</li></ul>
+<h2>Children</h2><p>The app is not directed at children under 13 and does not knowingly collect information from anyone.</p>
+<h2>Changes</h2><p>If this policy changes, the updated version will be posted on this page with a new date.</p>
+<h2>Contact</h2><p>Questions or requests: email <a href="mailto:tmosby137@gmail.com">tmosby137@gmail.com</a>, or <a href="https://github.com/wihoho/privacy/issues">open an issue on GitHub</a> (issues are public, so please use email for anything personal).</p>
+</main></body></html>
